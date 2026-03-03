@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Outer circles -->
+  <circle cx="50" cy="50" r="48" stroke="#f4d03f" stroke-width="1" fill="none" />
+  <circle cx="50" cy="50" r="44" stroke="#f4d03f" stroke-width="2" fill="none" />
+  
+  <!-- Hexagram / Seal of Solomon -->
+  <polygon points="50,8 88,72 12,72" stroke="#f4d03f" stroke-width="1.5" fill="none" />
+  <polygon points="50,92 88,28 12,28" stroke="#f4d03f" stroke-width="1.5" fill="none" />
+  
+  <!-- Inner circle and square -->
+  <circle cx="50" cy="50" r="22" stroke="#f4d03f" stroke-width="1" fill="none" stroke-dasharray="2,2" />
+  <rect x="35" y="35" width="30" height="30" stroke="#f4d03f" stroke-width="1" fill="none" transform="rotate(45 50 50)" />
+  
+  <!-- Center point -->
+  <circle cx="50" cy="50" r="4" fill="#f4d03f" />
+  
+  <!-- Cardinal points -->
+  <circle cx="50" cy="8" r="2" fill="#f4d03f" />
+  <circle cx="50" cy="92" r="2" fill="#f4d03f" />
+  <circle cx="8" cy="50" r="2" fill="#f4d03f" />
+  <circle cx="92" cy="50" r="2" fill="#f4d03f" />
+</svg>

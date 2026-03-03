@@ -1,0 +1,136 @@
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: dark;
+  color: #f8fafc;
+  background-color: #020617;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --cyan: #38bdf8;
+  --gold: #fbbf24;
+  --deep: #020617;
+  --slate: #1e293b;
+  --glass: rgba(30, 41, 59, 0.7);
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+code {
+  font-family: 'Fira Code', 'Cascadia Code', 'Source Code Pro', monospace;
+  background: var(--slate);
+  padding: 0.2em 0.4em;
+  border-radius: 4px;
+}
+
+a {
+  font-weight: 500;
+  color: var(--cyan);
+  text-decoration: inherit;
+  transition: color 0.2s;
+}
+a:hover {
+  color: var(--gold);
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+  background: linear-gradient(to bottom right, var(--gold), var(--cyan));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 0.5em;
+}
+
+.card {
+  padding: 2em;
+  background: var(--glass);
+  border: 1px solid var(--slate);
+  border-radius: 1rem;
+  backdrop-filter: blur(8px);
+  margin-top: 2rem;
+  text-align: left;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.component-card {
+  padding: 2rem;
+  background: var(--glass);
+  border: 1px solid var(--slate);
+  border-radius: 1rem;
+  text-align: left;
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.component-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--cyan);
+}
+
+.athanor {
+  border-left: 4px solid var(--gold);
+}
+
+.patchiest {
+  border-left: 4px solid var(--cyan);
+}
+
+footer {
+  margin-top: 5rem;
+  opacity: 0.6;
+  font-size: 0.9em;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+}
+
+.badge-athanor {
+  background: rgba(251, 191, 36, 0.1);
+  color: var(--gold);
+  border: 1px solid var(--gold);
+}
+
+.badge-patchiest {
+  background: rgba(56, 189, 248, 0.1);
+  color: var(--cyan);
+  border: 1px solid var(--cyan);
+}
+
+.mission-statement {
+  font-size: 1.5rem;
+  font-weight: 300;
+  color: #94a3b8;
+  max-width: 800px;
+  margin: 0 auto 3rem;
+}
