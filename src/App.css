@@ -56,6 +56,32 @@ section h2 {
   color: var(--gold);
 }
 
+.kiln h2 {
+  color: var(--crimson);
+}
+
+.loop-card h2 {
+  color: var(--emerald);
+}
+
+.core-concept {
+  margin: 1rem auto 2rem;
+  padding: 1.5rem;
+  background: rgba(225, 29, 72, 0.05);
+  border: 1px solid rgba(225, 29, 72, 0.3);
+  border-radius: 1rem;
+  max-width: 800px;
+}
+
+.core-concept h2 {
+  font-size: 1.5rem;
+  color: var(--crimson);
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+  background: none;
+  -webkit-text-fill-color: var(--crimson);
+}
+
 .card-links {
   margin-top: auto;
   display: flex;

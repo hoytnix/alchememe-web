@@ -14,6 +14,9 @@
 
   --cyan: #38bdf8;
   --gold: #fbbf24;
+  --crimson: #e11d48;
+  --emerald: #10b981;
+  --purple: #a855f7;
   --deep: #020617;
   --slate: #1e293b;
   --glass: rgba(30, 41, 59, 0.7);
@@ -47,6 +50,7 @@ a {
   text-decoration: inherit;
   transition: color 0.2s;
 }
+
 a:hover {
   color: var(--gold);
 }
@@ -55,6 +59,7 @@ h1 {
   font-size: 3.2em;
   line-height: 1.1;
   background: linear-gradient(to bottom right, var(--gold), var(--cyan));
+  background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   margin-bottom: 0.5em;
@@ -99,6 +104,19 @@ h1 {
   border-left: 4px solid var(--cyan);
 }
 
+.kiln {
+  border-left: 4px solid var(--crimson);
+}
+
+.awsm {
+  border-left: 4px solid var(--purple);
+}
+
+.loop-card {
+  border-top: 4px solid var(--emerald);
+  border-left: 1px solid var(--slate);
+}
+
 footer {
   margin-top: 5rem;
   opacity: 0.6;
@@ -125,6 +143,24 @@ footer {
   background: rgba(56, 189, 248, 0.1);
   color: var(--cyan);
   border: 1px solid var(--cyan);
+}
+
+.badge-kiln {
+  background: rgba(225, 29, 72, 0.1);
+  color: var(--crimson);
+  border: 1px solid var(--crimson);
+}
+
+.badge-awsm {
+  background: rgba(168, 85, 247, 0.1);
+  color: var(--purple);
+  border: 1px solid var(--purple);
+}
+
+.badge-loop {
+  background: rgba(16, 185, 129, 0.1);
+  color: var(--emerald);
+  border: 1px solid var(--emerald);
 }
 
 .mission-statement {
